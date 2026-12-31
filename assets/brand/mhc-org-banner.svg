@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="MHC Hackerspace — Madeira Hacker Club · Porto Velho/RO">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="78%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#7cff00" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#7cff00" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7cff00"/>
+      <stop offset="60%" stop-color="#7cff00" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#007bff" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Obsidian Canvas -->
+  <rect width="1200" height="300" rx="10" fill="#0a0a0a"/>
+  <rect width="1200" height="300" rx="10" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="10" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="10" fill="none" stroke="#2e2e2e" stroke-width="1"/>
+
+  <!-- Top Accent Hairline -->
+  <rect x="48" y="34" width="108" height="3" fill="url(#accent-line)"/>
+
+  <!-- Kicker -->
+  <text x="48" y="64" fill="#7cff00" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.4">/// PORTO VELHO · RO · BRASIL</text>
+
+  <!-- Wordmark: MHC Hackerspace -->
+  <g transform="translate(48, 134) skewX(-9)">
+    <text x="0" y="0" fill="#7cff00" font-family="'Montserrat', 'Segoe UI', Roboto, Arial, sans-serif" font-size="64" font-weight="900" letter-spacing="-2">MHC</text>
+    <text x="166" y="0" fill="#f5f5f5" font-family="'Montserrat', 'Segoe UI', Roboto, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-2">Hackerspace</text>
+  </g>
+
+  <!-- Tagline -->
+  <text x="48" y="182" fill="#a6afa1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="0.2">// Madeira Hacker Club — Bits, café e gambiarra criativa.</text>
+
+  <!-- Bottom Meta Strip -->
+  <line x1="48" y1="216" x2="740" y2="216" stroke="#2e2e2e" stroke-width="1"/>
+  <text x="48" y="248" fill="#f5f5f5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">DOMINGOS À TARDE</text>
+  <text x="205" y="248" fill="#6c7568" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">·</text>
+  <text x="224" y="248" fill="#7cff00" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">DISCOURSE ABERTO</text>
+  <text x="376" y="248" fill="#6c7568" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">·</text>
+  <text x="395" y="248" fill="#66b2ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">INFRA INCUS + GO</text>
+  <text x="546" y="248" fill="#6c7568" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">·</text>
+  <text x="565" y="248" fill="#a6afa1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">madeirahacker.club</text>
+
+  <!-- Subtle Reticle Behind Emblem -->
+  <g transform="translate(960, 152)" opacity="0.38">
+    <circle cx="0" cy="0" r="118" fill="none" stroke="#353f30" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="0" cy="0" r="88" fill="none" stroke="#2e2e2e" stroke-width="1"/>
+    <line x1="-132" y1="0" x2="-104" y2="0" stroke="#7cff00" stroke-width="1.2"/>
+    <line x1="104" y1="0" x2="132" y2="0" stroke="#7cff00" stroke-width="1.2"/>
+    <line x1="0" y1="-132" x2="0" y2="-104" stroke="#7cff00" stroke-width="1.2"/>
+    <line x1="0" y1="104" x2="0" y2="132" stroke="#7cff00" stroke-width="1.2"/>
+  </g>
+
+  <!-- Official Vector Symbol: Jacaré + Raio -->
+  <g transform="translate(792, 46) scale(0.355)" fill="#7cff00">
+    <path d="M29 347 367 24l26 45q6 7 12 4 44-20 88-7 45 15 87 42l242 5 34-29q8-7 19-6h16q16 0 28 18 16 24 20 39 3 8-3 18l-44 62-4-37-25 3-25 30-6-26-16 3-45 32-6-29-27 5-26 25-7-24-18 5-41 26-4-20-20 3-34 18-25 6-3-8-66 8v-12q173-48 414-75 10-2 5-15-8-24-18-32-6-3-25 0l-40 38-269 2q-11-1-28-11-38-17-67-13-35 8-68 13L207 285l176-8-132 143q61-17 123-48L70 584l166-253z"/>
+    <path d="M347 403q76-62 130-104 75-13 139 0l21-19 9 23 28 5 24-21 5 27 22 4 24-23 4 28 16 4 35-35-1 34 3 2-32 45q-166-66-300-22-73 23-127 52z" fill="#f5f5f5"/>
+    <path d="M446 132q22-9 46-6 2 18 21 12l11-4 4 5q-24 31-52 18-20-8-30-25z" fill="#f5f5f5"/>
+    <circle cx="881" cy="119" r="5" fill="#0a0a0a"/>
+  </g>
+</svg>
